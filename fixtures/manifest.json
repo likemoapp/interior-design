@@ -1,0 +1,113 @@
+{
+  "source_html_sha256": "22317f753adbeabaa32d84a9f129914199e9a76b739b8e7fbc3c874749ef18bd",
+  "license_scope": "UI06 authorized local illustrative and schematic fixtures only",
+  "files": {
+    "bedroom.png": "28f9f12f36b8a7f975a2a344a7f962a62ca2cb4c39ad0af4c348141450fddf87",
+    "cushion-simulation.png": "8e16c3fc2e06c7304755f968f2999b96aaeccea7b4814f7fdab5e0e853f8afdb",
+    "empty.png": "c8a60e30082adaa83ffe7120d278f81d8190c71c89924525dc33ae0bf6595aaa",
+    "hero.jpg": "e973abd12feb818730f63cdb80a639cf095cd4c114e3bab10c085bd547b4772d",
+    "living.png": "f015c0576a102eec8b97ff965234d511695211f7230f09bbcc8855a0548f0667",
+    "office.png": "1c55e1a2c28c50ba3bbc57214cab72cb522527bf6c4f8725b58b90ba6b0110ad",
+    "orientation.jpg": "1806a4af639d81c0a5600b61863ee6293b34cda49d8f11aba29ba50f6d83d1ee",
+    "photo-study.png": "85d0ae4ecd3b8853273d24d0288a9e9046421750125ddca3c2b4730ce4f9dcc0",
+    "shop.png": "9404a07005c32d1bb5e5f25c1d465d906194f59f46e7b6cac1f92afc645c1d1a",
+    "wall.png": "4f65b9ca3f7b1a48ec0dda99a2dc0f3bfd8c4ff57b0cd55a01cc1a9271ad0a17"
+  },
+  "rooms": {
+    "bedroom": {
+      "title": "Bedroom with two cupboards",
+      "description": "Separate built-ins, bed, window and a small spare area.",
+      "file": "bedroom.png",
+      "grid": [
+        960,
+        640
+      ],
+      "sha256": "28f9f12f36b8a7f975a2a344a7f962a62ca2cb4c39ad0af4c348141450fddf87",
+      "authored_svg_sha256": "b5e45d159a977fa9f1a6309f4a9836be8e824c6bacccfb2a6d8005d3ba50c227",
+      "simulation": null
+    },
+    "living": {
+      "title": "Living & dining",
+      "description": "Overlapping cushions, sofa and dining furniture.",
+      "file": "living.png",
+      "grid": [
+        960,
+        640
+      ],
+      "sha256": "f015c0576a102eec8b97ff965234d511695211f7230f09bbcc8855a0548f0667",
+      "authored_svg_sha256": "a8580849d9dbcac39b32445c4c0d873fc9f09ae83dfc950ce12e83167db2825d",
+      "simulation": null
+    },
+    "wall": {
+      "title": "Quiet wall study",
+      "description": "A narrow bounded wall fixture; no measured dimensions.",
+      "file": "wall.png",
+      "grid": [
+        960,
+        640
+      ],
+      "sha256": "4f65b9ca3f7b1a48ec0dda99a2dc0f3bfd8c4ff57b0cd55a01cc1a9271ad0a17",
+      "authored_svg_sha256": "1d0a37ceeb98b3c55dcdc84dbcd6da90bb089252b2c8a6ac1f7fcacd19e0130e",
+      "simulation": null
+    },
+    "empty": {
+      "title": "Empty space",
+      "description": "Explore a rug or leave an open area.",
+      "file": "empty.png",
+      "grid": [
+        960,
+        640
+      ],
+      "sha256": "c8a60e30082adaa83ffe7120d278f81d8190c71c89924525dc33ae0bf6595aaa",
+      "authored_svg_sha256": "4a85abee579d4652443fa30884f9d9895f075b0743b09d7302226237654d2174",
+      "simulation": null
+    },
+    "office": {
+      "title": "Small office",
+      "description": "Exploratory advice only, with glare and circulation.",
+      "file": "office.png",
+      "grid": [
+        960,
+        640
+      ],
+      "sha256": "1c55e1a2c28c50ba3bbc57214cab72cb522527bf6c4f8725b58b90ba6b0110ad",
+      "authored_svg_sha256": "458530357e4fcb815c245fcfa8cd7c953b2ba94b4cc5fcfc1d5e36d141b08469",
+      "simulation": null
+    },
+    "shop": {
+      "title": "Small retail space",
+      "description": "Exploratory advice only, display and customer paths.",
+      "file": "shop.png",
+      "grid": [
+        960,
+        640
+      ],
+      "sha256": "9404a07005c32d1bb5e5f25c1d465d906194f59f46e7b6cac1f92afc645c1d1a",
+      "authored_svg_sha256": "a6aacb49388bca8b4ff102ed75d7dbfef15c778a1cc207b7825cfc6877fcebd9",
+      "simulation": null
+    },
+    "photo-study": {
+      "title": "Sunlit living room",
+      "description": "Photo-style demonstration \u00b7 two independently selectable cushions.",
+      "file": "photo-study.png",
+      "grid": [
+        960,
+        640
+      ],
+      "sha256": "85d0ae4ecd3b8853273d24d0288a9e9046421750125ddca3c2b4730ce4f9dcc0",
+      "authored_svg_sha256": "dd00b6ba9e940d8bdba9a5671e619e4a0977d409c94ef08aba647af6f33b2c37",
+      "simulation": "cushion-simulation.png"
+    },
+    "orientation": {
+      "title": "Bedroom \u00b7 orientation check",
+      "description": "Authorized EXIF-6 test sample",
+      "file": "orientation.jpg",
+      "grid": [
+        960,
+        640
+      ],
+      "sha256": "1806a4af639d81c0a5600b61863ee6293b34cda49d8f11aba29ba50f6d83d1ee",
+      "simulation": null
+    }
+  }
+}

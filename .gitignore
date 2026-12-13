@@ -1,0 +1,16 @@
+.venv/
+.runtime/
+node_modules/
+.next/
+__pycache__/
+.pytest_cache/
+.env
+*.tsbuildinfo
+apps/web/public/samples/
+acceptance/screenshots/
+acceptance/logs/
+*.zip
+*.sqlite*
+.env.*
+!.env.example
+.DS_Store

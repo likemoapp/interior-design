@@ -1,0 +1,1 @@
+{"name":"atelier-d01","private":true,"packageManager":"pnpm@11.1.2","scripts":{"build":"pnpm --filter atelier-web build"}}

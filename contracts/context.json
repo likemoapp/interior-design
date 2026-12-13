@@ -1,0 +1,30 @@
+{
+  "home": {
+    "bedroom": "Bedroom",
+    "living-room": "Living room",
+    "dining": "Dining room",
+    "home-office": "Home office",
+    "prayer-pooja": "Prayer/pooja corner",
+    "balcony-adjacent": "Balcony-adjacent",
+    "other": "Other",
+    "empty-or-undecided": "Empty or not decided yet"
+  },
+  "office": {
+    "office-work": "Work area",
+    "meeting-room": "Meeting room",
+    "reception": "Reception",
+    "pantry": "Pantry",
+    "other": "Other",
+    "empty-or-undecided": "Empty or not decided yet"
+  },
+  "commercial": {
+    "shop": "Retail space",
+    "cafe-customer": "Hospitality",
+    "other": "Other",
+    "empty-or-undecided": "Empty or not decided yet"
+  },
+  "other": {
+    "other": "Other",
+    "empty-or-undecided": "Empty or not decided yet"
+  }
+}
